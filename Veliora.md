@@ -1,15 +1,5 @@
 Welcome to the Veliora wiki!
 
-## Veliora GitHub Wiki
-
-### Navigation
-- [Home](Home)
-- [Features](Features)
-- [Integrations](Integrations)
-- [FAQs](FAQs)
-
----
-
 ## Home
 
 <img width="1050" height="600" alt="2" src="https://github.com/user-attachments/assets/dd3705d0-ca19-401b-ba49-87fd7699a194" />
